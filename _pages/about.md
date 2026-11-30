@@ -11,7 +11,8 @@ redirect_from:
 <!-- I'm a Integrated PhD student in <u><a href="https://rcv.uos.ac.kr/" style="color: #009B8B; text-decoration:none">Robotics and Computer Vision Lab</a></u> at UOS, under the guidance of Prof. Jiyoung Jung. -->
 Hi! I am a Ph.D student in [Robotics and Computer Vision Lab](https://sites.google.com/view/rcvuos/home) at University of Seoul, under the guidance of Prof. [Jiyoung Jung](https://rcv.uos.ac.kr/).
 
-My research focuses on **robust and efficient adaptation of 3D foundation models** for reliable deployment in real-world applications. I am particularly interested in 3D understanding under **challenging conditions**, such as distribution shifts and resource constraints.
+My research focuses on **robust and efficient adaptation of foundation models**, particularly for **3D and multimodal understanding**. 
+I aim to improve their generalization and reliability under challenging real-world conditions, such as distribution shifts and resource constraints.
 
 [[CV](https://drive.google.com/file/d/1oenePSJgyC8X-jh5IFU26KosUzj5Glmh/view?usp=sharing)]
 <!-- [[CV](https://drive.google.com/file/d/1NSBrPAel1UjeMM4QLK7ixEQ-RMy_7XwX/view?usp=sharing)] -->
