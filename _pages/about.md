@@ -34,17 +34,17 @@ Mar. 2016 - Feb. 2022
 <!-- (<span style="color:darkred">*conference*</span>, <span style="color: #3700FF">*journal*</span>) -->
 
 - **Understanding and Generalizing Adversarial Purification for Robust 3D Point Cloud Recognition** \\
-[paper] [[code](https://github.com/gyjung975/AF-APC)] \\
+[paper] [code] \\
 **Geunyoung Jung**, Jiyoung Jung \\
 Under review
 
 - **Class Topology Survives Corruption: Prior, Monitor, and Repair for 3D Continual Test-Time Adaptation** \\
-[paper] [[code](https://github.com/gyjung975/ToCoTTA)] \\
+[paper] [code] \\
 **Geunyoung Jung**, Inseok Kong, Jiyoung Jung \\
 Under review
 
 - **Mitigating Feature Collapse for Test-Time Adaptation of 3D VLMs via Distribution-Guided Regularization** \\
-[paper] [[code](https://github.com/gyjung975/DGRe-FC)] \\
+[paper] [code] \\
 **Geunyoung Jung**, Inseok Kong, Jiyoung Jung \\
 Under review
 
