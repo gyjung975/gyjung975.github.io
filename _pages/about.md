@@ -68,15 +68,15 @@ Changdae Oh, Gyeongdeok Seo, **Geunyoung Jung**, Zhi-Qi Cheng, Hosik Choi, Jiyou
 **Geunyoung Jung**, Soohong Kim, Inseok Kong, Jiyoung Jung \\
 **CVPR** 2026 Findings
 
-- **ReCoD: Enhancing Image Description for Cross-Modal Understanding via Retrieval and Comparison Feedback Mechanism** \\
-[[paper](https://www.sciencedirect.com/science/article/pii/S0925231226004224)] [[code](https://github.com/gyjung975/ReCoD)] \\
-**Geunyoung Jung**, Jun Park, Hankyeol Lee, Kyungwoo Song, Jiyoung Jung \\
-**Neurocomputing** 2026 (SCIE, JCR 2025 IF=6.7)
-
 - **P<sup>3</sup>T: Prototypical Point-level Prompt Tuning with Enhanced Generalization for 3D Vision-Language Models** \\
 [[paper](https://arxiv.org/abs/2604.15703)] [[code](https://github.com/gyjung975/P3T)] \\
 **Geunyoung Jung**, Soohong Kim, Kyungwoo Song, Jiyoung Jung \\
 **ICRA** 2026
+
+- **ReCoD: Enhancing Image Description for Cross-Modal Understanding via Retrieval and Comparison Feedback Mechanism** \\
+[[paper](https://www.sciencedirect.com/science/article/pii/S0925231226004224)] [[code](https://github.com/gyjung975/ReCoD)] \\
+**Geunyoung Jung**, Jun Park, Hankyeol Lee, Kyungwoo Song, Jiyoung Jung \\
+**Neurocomputing** 2026 (SCIE, JCR 2025 IF=6.7)
 
 - **Enhancing Visual Classification using Comparative Descriptors** \\
 [[paper](https://arxiv.org/abs/2411.05357)] [[code](https://github.com/hk1ee/Comparative-CLIP)] \\
