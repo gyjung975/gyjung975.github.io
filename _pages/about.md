@@ -101,12 +101,10 @@ Changdae Oh, Hyeji Hwang, Hee-young Lee, YongTaek Lim, **Geunyoung Jung**, Jiyou
 
 ## Academic Service
 * Conference Reviewer:
-  * CVPR 2025, 2026
-  * ECCV 2026
-  * NeurIPS 2026
-  * ICLR 2027
-  * ICRA 2026, 2027
-  * MM 2026
+  * **CVPR** (2025, 2026), **ECCV** (2026), **WACV** (2027), **BMVC** (2025)
+  * **NeurIPS** (2026), **ICLR** (2027)
+  * **ICRA** (2026, 2027)
+  * **ACM MM** (2026)
 
 ## Awards & Honors
 - **Grand Prize**, Outstanding Student Paper Award \\
