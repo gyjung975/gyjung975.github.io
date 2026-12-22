@@ -14,6 +14,8 @@ Hi! I am a Ph.D student in [Robotics and Computer Vision Lab](https://sites.goog
 My research focuses on **robust and efficient adaptation of foundation models**, particularly for **3D and multimodal understanding**. 
 I aim to improve their generalization and reliability under challenging real-world conditions, such as distribution shifts and resource constraints.
 
+**I am currently looking for research internship opportunities. Please feel free to reach out!**
+
 [[CV](https://drive.google.com/file/d/19vW0t3OnO1t3JvrY-jYn5KxCSvwREyKu/view?usp=sharing)]
 <!-- [[CV](https://drive.google.com/file/d/1NSBrPAel1UjeMM4QLK7ixEQ-RMy_7XwX/view?usp=sharing)] -->
 
