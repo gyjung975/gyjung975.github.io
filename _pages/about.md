@@ -34,17 +34,17 @@ Mar. 2016 - Feb. 2022
 <!-- (<span style="color:darkred">*conference*</span>, <span style="color: #3700FF">*journal*</span>) -->
 
 - **Understanding and Generalizing Adversarial Purification for Robust 3D Point Cloud Recognition** \\
-[paper] [code] \\
+[project page] [paper] [code] \\
 **Geunyoung Jung**, Jiyoung Jung \\
 Under review
 
 - **Class Topology Survives Corruption: Prior, Monitor, and Repair for 3D Continual Test-Time Adaptation** \\
-[paper] [code] \\
+[project page] [paper] [code] \\
 **Geunyoung Jung**, Inseok Kong, Jiyoung Jung \\
 Under review
 
 - **Mitigating Feature Collapse for Test-Time Adaptation of 3D VLMs via Distribution-Guided Regularization** \\
-[paper] [code] \\
+[project page] [paper] [code] \\
 **Geunyoung Jung**, Inseok Kong, Jiyoung Jung \\
 Under review
 
@@ -64,12 +64,12 @@ Changdae Oh, Gyeongdeok Seo, **Geunyoung Jung**, Zhi-Qi Cheng, Hosik Choi, Jiyou
 **TPAMI** 2026 (SCIE, JCR 2025 IF=20.4)
 
 - **APC: Transferable and Efficient Adversarial Point Counterattack for Robust 3D Point Cloud Recognition** \\
-[[paper](https://arxiv.org/abs/2604.15708)] [[code](https://github.com/gyjung975/APC)] \\
+[[project page](https://gyjung975.github.io/APC-page/)] [[paper](https://arxiv.org/abs/2604.15708)] [[code](https://github.com/gyjung975/APC)] \\
 **Geunyoung Jung**, Soohong Kim, Inseok Kong, Jiyoung Jung \\
 **CVPR** 2026 Findings
 
 - **P<sup>3</sup>T: Prototypical Point-level Prompt Tuning with Enhanced Generalization for 3D Vision-Language Models** \\
-[[paper](https://arxiv.org/abs/2604.15703)] [[code](https://github.com/gyjung975/P3T)] \\
+[[project page](https://gyjung975.github.io/P3T-page/)] [[paper](https://arxiv.org/abs/2604.15703)] [[code](https://github.com/gyjung975/P3T)] \\
 **Geunyoung Jung**, Soohong Kim, Kyungwoo Song, Jiyoung Jung \\
 **ICRA** 2026
 
